@@ -53,7 +53,9 @@ $ mkdir my-project && cd my-project
      - To use something from `command.go`: `github.com/hhhapz/cool-project/client/command`
      - To use something from `server.go` or `options.go`: `github.com/hhhapz/cool-project/server`
 
-   - Common Issue 3: Stuff from my main package in other files isn't being recognized
+**   Common Issue **
+
+ Stuff from my main package in other files isn't being recognized
      - When compiling a Go program, the main package is special. As already mentioned, it cannot be imported.
      - However, because there are no explicit imports, you must list all files in the main package or specify the directory of the main package.
      - In the above file structure, running `go run ./main.go` will not work. You must do either of the two options instead:
