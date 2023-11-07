@@ -41,18 +41,9 @@ import "<module-name>/path/to/directory/from/root"
 
 Examples:
 Given the following file structure and a module name of github.com/hhhapz/cool-project:
-/cool-project
-├── client
-│   ├── client.go
-│   ├── command
-│   │   └── command.go
-│   └── user.go
-├── config.go
-├── go.mod
-├── main.go
-└── server
-    ├── options.go
-    └── server.go
+
+
+<img width="240" alt="Screenshot 2023-11-07 at 14 50 38" src="https://github.com/MICU-ADMIN/corporations/assets/145974295/ac66120e-9eeb-4a79-8927-8ceb1c257c00">
 
 
 To use something from config.go in main.go: You do not need to import anything.
