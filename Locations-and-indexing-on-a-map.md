@@ -1,4 +1,5 @@
-<iframe style="background: #FFFFFF;border: none;border-radius: 2px;box-shadow: 0 2px 10px 0 rgba(70, 76, 79, .2);" width="640" height="480" src="https://charts.mongodb.com/charts-project-0-qwnlh/embed/charts?id=6552c9c1-adf2-4b4d-825d-a85ae0e47331&maxDataAge=3600&theme=light&autoRefresh=true"></iframe>
+
+![Locations](https://github.com/MICU-ADMIN/corporations/assets/145974295/7cae0e6e-d8f2-43af-8bfb-94b5074e9c1e)
 
 Title: Navigating Location Data: Choosing MongoDB for Geo-spatial Solutions
 
